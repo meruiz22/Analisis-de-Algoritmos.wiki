@@ -6,3 +6,8 @@
 Algoritmo es un conjunto de reglas para efectuar algún cálculo, bien sea a mano o, más frecuentemente, en una máquina
 
 ![image](https://github.com/user-attachments/assets/4d910d61-803a-4561-9780-6654383cd77f)
+
+## Algoritmia 
+-Estudio de los algoritmos
+-Ciencia que permite evaluar el efecto de factores externos sobre los algoritmos disponibles 
+-Ciencia que indica la forma de diseñar un nuevo algoritmo para una tarea concreta.
