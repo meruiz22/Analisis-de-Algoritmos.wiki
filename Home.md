@@ -9,5 +9,7 @@ Algoritmo es un conjunto de reglas para efectuar algún cálculo, bien sea a man
 
 ## Algoritmia 
 -Estudio de los algoritmos
+
 -Ciencia que permite evaluar el efecto de factores externos sobre los algoritmos disponibles 
+
 -Ciencia que indica la forma de diseñar un nuevo algoritmo para una tarea concreta.
