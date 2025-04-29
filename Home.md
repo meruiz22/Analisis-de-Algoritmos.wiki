@@ -13,3 +13,9 @@ Algoritmo es un conjunto de reglas para efectuar algún cálculo, bien sea a man
 -Ciencia que permite evaluar el efecto de factores externos sobre los algoritmos disponibles 
 
 -Ciencia que indica la forma de diseñar un nuevo algoritmo para una tarea concreta.
+
+### Ejemplo 
+![image](https://github.com/user-attachments/assets/db3b58ec-dbba-4fe4-8f28-b88fcfd70dfc)
+
+
+### Ejercicio realizado en clase 
