@@ -2,6 +2,7 @@
 ## Notación
 La notación en algoritmia se refiere a los símbolos y convenciones utilizados para representar conceptos matemáticos y de programación de manera estandarizada. 
 Incluye:
+### Tipos de anotación 
 
 Notación Big-O: Describe el comportamiento asintótico de funciones (O, Ω, Θ)
 
