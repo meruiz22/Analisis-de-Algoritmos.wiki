@@ -3,7 +3,7 @@
 
 Código en java 
 
-''' java
+``` java
 public class MergeSortExample {
 
     public static void merge(int[] A, int p, int q, int r) {
@@ -67,4 +67,4 @@ public class MergeSortExample {
         System.out.println();
     }
 }
-'''
+```
