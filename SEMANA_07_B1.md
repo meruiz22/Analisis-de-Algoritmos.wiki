@@ -94,4 +94,25 @@ Comparando `f(n)` con `n^log_b(a)`:
 
 Resolver la recurrencia:
 
+T(n) = 2T(n/2) + n
+
+Identificamos los parámetros:
+- `a = 2`
+- `b = 2`
+- `f(n) = n`
+- `log_b(a) = log₂(2) = 1`
+
+Como `f(n) = Θ(n^1)` y `n^1 = n^log₂(2)`, estamos en el **caso 2** del teorema maestro:
+
+✅ Solución:  
+`T(n) = Θ(n log n)`
+
+---
+
+## Referencias
+
+- [📘 Amortized Analysis - GeeksforGeeks](https://www.geeksforgeeks.org/amortized-analysis/)
+- [📘 Recurrence Relations - GeeksforGeeks](https://www.geeksforgeeks.org/recurrence-relation/)
+- [📘 Master Theorem - MIT OpenCourseWare](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-4-master-method/)
+
 
