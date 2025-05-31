@@ -17,6 +17,9 @@ Algoritmo es un conjunto de reglas para efectuar algún cálculo, bien sea a man
 ### Ejemplo 
 ![image](https://github.com/user-attachments/assets/db3b58ec-dbba-4fe4-8f28-b88fcfd70dfc)
 
+## Eficiencia
+• Un algoritmo debe ser rápido y usar la menor cantidad de recursos. Es una relación entre los recursos consumidos, fundamentalmente tiempo y memoria versus los productos obtenidos.
+
 
 
 
