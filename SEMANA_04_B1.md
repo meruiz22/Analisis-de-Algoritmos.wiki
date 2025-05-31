@@ -25,12 +25,7 @@ Notación | Nombre | Ejemplo de Algoritmo | Descripción
 (O(n!)) | Factorial | Generar permutaciones | Extremadamente lento, para problemas exhaustivos.
 
 
-<h2>Referencias</h2>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Big_O_notation">Wikipedia: Big O notation</a></li>
-<li><a href="https://www.programiz.com/dsa/asymptotic-notations">Programiz: Asymptotic Notations</a></li>
-<li><a href="https://www.geeksforgeeks.org/analysis-algorithms-big-o-analysis/">GeeksforGeeks: Analysis of Algorithms | Big-O analysis</a></li>
-</ul>
+
 </body></html><!--EndFragment-->
 </body>
 </html>2. Notación asintótica
