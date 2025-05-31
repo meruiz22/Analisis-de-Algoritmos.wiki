@@ -18,5 +18,5 @@ Algoritmo es un conjunto de reglas para efectuar algún cálculo, bien sea a man
 ![image](https://github.com/user-attachments/assets/db3b58ec-dbba-4fe4-8f28-b88fcfd70dfc)
 
 
-### Ejercicio realizado en clase 
+
 
