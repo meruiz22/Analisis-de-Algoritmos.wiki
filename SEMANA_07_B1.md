@@ -73,3 +73,25 @@ Significa: dividir el problema en 2 partes de tamaño `n/2` y **combinarlas en t
 #### Teorema maestro (Master Theorem)
 
 Se aplica a recurrencias de la forma:
+
+T(n) = aT(n/b) + f(n)
+Comparando `f(n)` con `n^log_b(a)`:
+
+- Si `f(n) = O(n^c)` con `c < log_b(a)`  
+  ⇒ `T(n) = Θ(n^log_b(a))`
+
+- Si `f(n) = Θ(n^log_b(a))`  
+  ⇒ `T(n) = Θ(n^log_b(a) * log n)`
+
+- Si `f(n) = Ω(n^c)` con `c > log_b(a)` y se cumple la **condición de regularidad**  
+  ⇒ `T(n) = Θ(f(n))`
+
+> Condición de regularidad: `a * f(n/b) ≤ k * f(n)` para alguna constante `k < 1` y suficientemente grande `n`.
+
+---
+
+### Ejemplo aplicado
+
+Resolver la recurrencia:
+
+
