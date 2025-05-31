@@ -1,8 +1,8 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h2>2. Notación asintótica</h2>
+<!--StartFragment--><html><head></head><body><h2> Notación asintótica</h2>
 <p>La notación asintótica es una herramienta matemática utilizada en el análisis de algoritmos para describir el comportamiento de las funciones cuando el tamaño de la entrada ((n)) tiende a infinito. Permite comparar la eficiencia de diferentes algoritmos al enfocarse en su tasa de crecimiento, ignorando constantes y detalles específicos como el hardware o el lenguaje de programación.</p>
-<h3>2.1 Notación para el "orden de" (Big O)</h3>
+<h3> Notación para el "orden de" (Big O)</h3>
 <p>La notación Big O es la más comúnmente utilizada para describir el peor caso de un algoritmo, indicando el máximo tiempo o espacio que puede requerir para una entrada de tamaño (n).</p>
 <h4>Definición</h4>
 <p>Formalmente, una función (f(n)) es (O(g(n))) si existen constantes positivas (c) y (n_0) tales que (0 \leq f(n) \leq c \cdot g(n)) para todo (n \geq n_0). Esto significa que (f(n)) crece como máximo tan rápido como (g(n)) para valores grandes de (n). Por ejemplo, si un algoritmo tiene un tiempo de ejecución (f(n) = 3n^2 + 2n + 1000), se simplifica a (O(n^2)), ya que el término (n^2) domina.</p>
