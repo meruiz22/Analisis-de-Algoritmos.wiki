@@ -111,8 +111,8 @@ Como `f(n) = Θ(n^1)` y `n^1 = n^log₂(2)`, estamos en el **caso 2** del teorem
 
 ## Referencias
 
-- [📘 Amortized Analysis - GeeksforGeeks](https://www.geeksforgeeks.org/amortized-analysis/)
-- [📘 Recurrence Relations - GeeksforGeeks](https://www.geeksforgeeks.org/recurrence-relation/)
-- [📘 Master Theorem - MIT OpenCourseWare](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-4-master-method/)
+- [ Amortized Analysis - GeeksforGeeks](https://www.geeksforgeeks.org/amortized-analysis/)
+- [ Recurrence Relations - GeeksforGeeks](https://www.geeksforgeeks.org/recurrence-relation/)
+- [ Master Theorem - MIT OpenCourseWare](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-4-master-method/)
 
 
