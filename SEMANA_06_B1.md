@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1> Análisis de Algoritmos</h1>
 <p>El análisis de algoritmos evalúa el rendimiento de un algoritmo en términos de tiempo (complejidad temporal) y espacio (complejidad espacial) requeridos para resolver un problema. Este análisis es esencial para comparar soluciones y elegir la más eficiente, especialmente en aplicaciones donde el rendimiento es crítico, como bases de datos o sistemas en tiempo real.</p>
-<h2>3.1 Introducción al Análisis de Algoritmos</h2>
+<h2> Introducción al Análisis de Algoritmos</h2>
 <p>El análisis de algoritmos mide cuánto tiempo y memoria necesita un algoritmo en función del tamaño de la entrada ((n)). Esto permite predecir su comportamiento con datos grandes y optimizar recursos.</p>
 <h3> Importancia</h3>
 <ul>
