@@ -96,7 +96,14 @@ public class Fibonacci {
     }
 } 
 ```
+![Imagen de WhatsApp 2025-05-31 a las 12 37 30_2c612bd9](https://github.com/user-attachments/assets/e1581dfc-1881-4691-9f55-1e2c5c12f3fe)
+![Imagen de WhatsApp 2025-05-31 a las 12 37 31_5aae366a](https://github.com/user-attachments/assets/57b77820-d8c4-4db2-b1c4-c71512e36fe4)
+
+
 
 
 # Regla del límite
 ![image](https://github.com/user-attachments/assets/57e60c8f-9374-482a-b5c5-486b1f419ca7)
+![Imagen de WhatsApp 2025-05-31 a las 11 53 40_edd90aa0](https://github.com/user-attachments/assets/0e464fd2-89bc-4e98-99cf-92f7f5f269db)
+![Imagen de WhatsApp 2025-05-31 a las 11 53 41_0e539221](https://github.com/user-attachments/assets/dce952ac-f524-4ee7-b336-aa2a1306615c)
+
