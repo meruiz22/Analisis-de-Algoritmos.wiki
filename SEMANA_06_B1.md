@@ -59,7 +59,7 @@ BEGIN
         RETURN 0;
     END;
 END;
-
+```
 Análisis: En el peor caso, el bucle se ejecuta n veces, dando una complejidad de O(n).
 
 ## Complejidad Espacial
