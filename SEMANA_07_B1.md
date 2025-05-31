@@ -1,4 +1,4 @@
-## 3.2 Análisis del caso medio
+## Análisis del caso medio
 
 El **análisis del caso medio** calcula el tiempo de ejecución **esperado** de un algoritmo, suponiendo que todas las entradas posibles tienen la **misma probabilidad** de ocurrir. Es útil cuando el mejor y el peor caso no reflejan adecuadamente el comportamiento del algoritmo en la práctica.
 
@@ -21,7 +21,7 @@ El caso medio es particularmente útil cuando:
 
 ---
 
-## 3.3 Análisis amortizado
+##  Análisis amortizado
 
 El **análisis amortizado** mide el **costo promedio por operación** de una secuencia de operaciones, incluso si algunas son costosas ocasionalmente. A diferencia del caso medio, **no depende de la probabilidad**, sino del comportamiento a lo largo del tiempo.
 
@@ -45,7 +45,7 @@ Supongamos que insertamos elementos en un vector que duplica su tamaño cuando s
 
 ---
 
-## 3.4 Recurrencias
+##  Recurrencias
 
 Una **recurrencia** es una ecuación que define el tiempo de ejecución de un algoritmo en función del tamaño del problema y el tiempo que tarda en resolver subproblemas.
 
@@ -55,3 +55,21 @@ Una **recurrencia** es una ecuación que define el tiempo de ejecución de un al
 
 ```text
 T(n) = 2T(n/2) + O(n)
+```
+Significa: dividir el problema en 2 partes de tamaño `n/2` y **combinarlas en tiempo lineal**.
+
+### Métodos para resolver recurrencias
+
+#### Árbol de recurrencia
+
+- Se representa visualmente el desglose del problema como un árbol.
+- Se suman los costos por nivel del árbol para obtener el costo total.
+
+#### Sustitución (por conjetura)
+
+- Se asume una solución (por ejemplo `T(n) = O(n log n)`).
+- Se verifica por **inducción matemática** que la solución satisface la recurrencia.
+
+#### Teorema maestro (Master Theorem)
+
+Se aplica a recurrencias de la forma:
