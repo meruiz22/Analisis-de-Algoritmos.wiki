@@ -66,6 +66,7 @@ función busquedaBinaria(lista, valor):
         sino:
             inicio ← medio + 1
     retornar -1  // No encontrado
+```
 
 ##  Aplicaciones
 
