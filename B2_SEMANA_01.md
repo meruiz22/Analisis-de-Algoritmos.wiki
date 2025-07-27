@@ -1,15 +1,15 @@
-# 📌 Algoritmos Voraces
+#  Algoritmos Voraces
 
 Los **algoritmos voraces (greedy algorithms)** son una estrategia de diseño de algoritmos que toman decisiones paso a paso eligiendo la opción que parece más óptima en ese momento, **sin considerar decisiones futuras**. Su objetivo es construir una solución global mediante elecciones locales óptimas.
 
-## 🧠 ¿Cómo funcionan?
+##  ¿Cómo funcionan?
 
 1. Dividen el problema en subproblemas.
 2. En cada paso eligen la mejor opción disponible localmente.
 3. No reconsideran decisiones previas.
 4. Funcionan bien cuando una decisión local lleva a una solución global óptima.
 
-## 📌 Ejemplos comunes
+##  Ejemplos comunes
 
 - Problema de la **mochila fraccional**.
 - Algoritmo de **Prim** y **Kruskal** (árbol de expansión mínima).
@@ -18,7 +18,7 @@ Los **algoritmos voraces (greedy algorithms)** son una estrategia de diseño de 
 
 ---
 
-# 🔍 Características de los Algoritmos Voraces
+#  Características de los Algoritmos Voraces
 
 - **Codicia (greediness):** Escoge la mejor alternativa en el momento.
 - **No retrocede (no backtracking):** Las decisiones son finales.
@@ -28,11 +28,11 @@ Los **algoritmos voraces (greedy algorithms)** son una estrategia de diseño de 
 
 ---
 
-# 🌐 Grafos No Dirigidos
+#  Grafos No Dirigidos
 
 Un **grafo no dirigido** es una estructura que consta de un conjunto de **nodos (vértices)** conectados por **aristas (edges)** sin dirección. Es decir, si un nodo A está conectado con un nodo B, también se puede ir de B a A.
 
-## 📌 Definición formal
+##  Definición formal
 
 Un grafo no dirigido se define como:
 
@@ -40,14 +40,14 @@ Un grafo no dirigido se define como:
   - \( V \): conjunto de vértices.
   - \( E \): conjunto de pares **no ordenados** de vértices, es decir, \( \{u, v\} = \{v, u\} \).
 
-## 🧩 Propiedades principales
+##  Propiedades principales
 
 - **Simetría:** Las conexiones son bidireccionales.
 - **Grado de un vértice:** Número de conexiones de un nodo.
 - **Componentes conexas:** Partes del grafo donde todos los nodos están conectados directa o indirectamente.
 - **No hay flechas:** A diferencia de los grafos dirigidos, las aristas no tienen orientación.
 
-## 📚 Aplicaciones
+##  Aplicaciones
 
 - Modelado de **redes sociales** (amistades mutuas).
 - **Mapas y rutas** de transporte.
@@ -56,7 +56,7 @@ Un grafo no dirigido se define como:
 
 ---
 
-## 📖 Referencias Bibliográficas
+##  Referencias Bibliográficas
 
 - Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. (2009). *Introduction to Algorithms* (3rd ed.). MIT Press.
 - Dasgupta, S., Papadimitriou, C., & Vazirani, U. (2006). *Algorithms*. McGraw-Hill.
