@@ -80,7 +80,7 @@ En lugar de realizar **8 multiplicaciones** de submatrices como en el método cl
 
 ---
 
-## ✍️ División en submatrices
+##  División en submatrices
 
 Dadas matrices cuadradas \( A \) y \( B \):
 
